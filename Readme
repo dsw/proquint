@@ -57,6 +57,8 @@ Remote implementations by others:
 
  * Go implementation by Nat Welch: https://github.com/icco/proquint
 
+ * Go implementation by Lucas Bremgartner: https://github.com/breml/proquint
+
  * Haskell implementation by Francesco Gazzetta: https://hackage.haskell.org/package/proquint
 
 See License.txt for copyright and terms of use.
